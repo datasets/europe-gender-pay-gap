@@ -1,0 +1,607 @@
+{
+  "name": "europe-gender-pay-gap",
+  "title": "Gender Pay Gap by Country in Europe",
+  "description": "Women in Estonia earn 19% less per hour than men, the widest gender pay gap in the EU; in Luxembourg they earn slightly more. The difference between men's and women's average hourly pay in 36 European countries by year since 2002, with breakdowns by industry and age.",
+  "keywords": [
+    "gender pay gap by country",
+    "gender pay gap Europe",
+    "EU gender pay gap",
+    "wage gap between men and women",
+    "unadjusted gender pay gap",
+    "gender pay gap by industry",
+    "gender pay gap by age",
+    "women's pay vs men's pay",
+    "Eurostat gender pay gap",
+    "equal pay Europe"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (Eurostat's reuse policy: free to reuse with the source acknowledged and changes stated)",
+      "path": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat: Gender pay gap in unadjusted form (sdg_05_20)",
+      "path": "https://doi.org/10.2908/SDG_05_20"
+    },
+    {
+      "title": "Eurostat: Gender pay gap in unadjusted form by NACE Rev. 2 activity (earn_gr_gpgr2)",
+      "path": "https://doi.org/10.2908/EARN_GR_GPGR2"
+    },
+    {
+      "title": "Eurostat: Gender pay gap in unadjusted form by age (earn_gr_gpgr2ag)",
+      "path": "https://doi.org/10.2908/EARN_GR_GPGR2AG"
+    }
+  ],
+  "status": "monitored",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 450,
+    "gate": {
+      "resources": {
+        "gender-pay-gap": {
+          "key": [
+            "area_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.05
+        },
+        "gender-pay-gap-by-industry": {
+          "key": [
+            "area_code",
+            "industry_code",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.05
+        },
+        "gender-pay-gap-by-age": {
+          "key": [
+            "area_code",
+            "age_group",
+            "year"
+          ],
+          "dateField": "year",
+          "maxKeyLoss": 0.05
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "gender-pay-gap",
+      "path": "data/gender-pay-gap.csv",
+      "title": "Gender pay gap by European country and year since 2002",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country, or group of countries such as the EU, as Eurostat names it."
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Eurostat's code for the area. Mostly the ISO two-letter code, but Greece is EL and the United Kingdom is UK."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 three-letter country code. Blank for groups."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country, or group for EU and euro area averages. Leave groups out when you rank or count countries.",
+            "constraints": {
+              "enum": [
+                "country",
+                "group"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year the pay refers to."
+          },
+          {
+            "name": "gap_pct",
+            "type": "number",
+            "description": "Gender pay gap: how much less women earn per hour than men, on average, as a percentage of men's average gross hourly pay. Negative means women earn more. Not adjusted for job, hours, age or experience. Blank where Eurostat withholds the figure."
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "Eurostat's flag letters for the figure, such as p or bp. Blank means no flag."
+          },
+          {
+            "name": "flag_meaning",
+            "type": "string",
+            "description": "The flags in words: b break in series, d definition differs, e estimated, p provisional, u low reliability, C confidential."
+          },
+          {
+            "name": "industry_classification",
+            "type": "string",
+            "description": "Industry list used to decide which employers count: NACE Rev. 1.1 for 2002 and 2006, NACE Rev. 2 from 2007. Eurostat calls the two a close match, but treat 2007 as a small break.",
+            "constraints": {
+              "enum": [
+                "NACE Rev. 1.1",
+                "NACE Rev. 2"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "gender-pay-gap-by-industry",
+      "path": "data/gender-pay-gap-by-industry.csv",
+      "title": "Gender pay gap by industry, European country and year since 2007",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area_code",
+          "industry_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country, or group of countries such as the EU, as Eurostat names it."
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Eurostat's code for the area. Mostly the ISO two-letter code, but Greece is EL and the United Kingdom is UK."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 three-letter country code. Blank for groups."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country, or group for EU and euro area averages. Leave groups out when you rank or count countries.",
+            "constraints": {
+              "enum": [
+                "country",
+                "group"
+              ]
+            }
+          },
+          {
+            "name": "industry_code",
+            "type": "string",
+            "description": "NACE Rev. 2 code: a letter for one section, such as K for finance and insurance, or a range for a total. B-S_X_O is the whole economy as used in gender-pay-gap.csv."
+          },
+          {
+            "name": "industry",
+            "type": "string",
+            "description": "Industry name."
+          },
+          {
+            "name": "industry_level",
+            "type": "string",
+            "description": "section for one industry, total for a group of them (B-S, B-S_X_O and B-N).",
+            "constraints": {
+              "enum": [
+                "section",
+                "total"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year the pay refers to."
+          },
+          {
+            "name": "gap_pct",
+            "type": "number",
+            "description": "Gender pay gap: how much less women earn per hour than men, on average, as a percentage of men's average gross hourly pay. Negative means women earn more. Not adjusted for job, hours, age or experience. Blank where Eurostat withholds the figure."
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "Eurostat's flag letters for the figure, such as p or bp. Blank means no flag."
+          },
+          {
+            "name": "flag_meaning",
+            "type": "string",
+            "description": "The flags in words: b break in series, d definition differs, e estimated, p provisional, u low reliability, C confidential."
+          }
+        ]
+      }
+    },
+    {
+      "name": "gender-pay-gap-by-age",
+      "path": "data/gender-pay-gap-by-age.csv",
+      "title": "Gender pay gap by age group, European country and year since 2007",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area_code",
+          "age_group",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country, or group of countries such as the EU, as Eurostat names it."
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Eurostat's code for the area. Mostly the ISO two-letter code, but Greece is EL and the United Kingdom is UK."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 three-letter country code. Blank for groups."
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country, or group for EU and euro area averages. Leave groups out when you rank or count countries.",
+            "constraints": {
+              "enum": [
+                "country",
+                "group"
+              ]
+            }
+          },
+          {
+            "name": "age_group",
+            "type": "string",
+            "description": "Age of the employees compared.",
+            "constraints": {
+              "enum": [
+                "Under 25",
+                "25 to 34",
+                "35 to 44",
+                "45 to 54",
+                "55 to 64",
+                "65 and over"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year the pay refers to."
+          },
+          {
+            "name": "gap_pct",
+            "type": "number",
+            "description": "Gender pay gap: how much less women earn per hour than men, on average, as a percentage of men's average gross hourly pay. Negative means women earn more. Not adjusted for job, hours, age or experience. Blank where Eurostat withholds the figure."
+          },
+          {
+            "name": "flags",
+            "type": "string",
+            "description": "Eurostat's flag letters for the figure, such as p or bp. Blank means no flag."
+          },
+          {
+            "name": "flag_meaning",
+            "type": "string",
+            "description": "The flags in words: b break in series, d definition differs, e estimated, p provisional, u low reliability, C confidential."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "latest-ranking",
+      "title": "Women in Estonia earn 19% less per hour than men; in Luxembourg they earn slightly more",
+      "description": "Gap between men's and women's average gross hourly pay in 2024, as a percentage of men's pay. It covers all employees together and does not compare men and women in the same job.",
+      "resources": [
+        "gender-pay-gap"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 620,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.gap_pct)",
+            "as": "gap"
+          },
+          {
+            "filter": "datum.yr == 2024 && (datum.area_type == 'country' || datum.area_code == 'EU27_2020')"
+          },
+          {
+            "calculate": "datum.area_code == 'EU27_2020' ? 'EU average' : datum.area",
+            "as": "name"
+          },
+          {
+            "calculate": "datum.area_code == 'EU27_2020' ? 'EU average' : indexof(['CH','IS','NO','UK','AL','ME','MK','RS','TR','BA'], datum.area_code) >= 0 ? 'Outside the EU' : 'EU country'",
+            "as": "kind"
+          },
+          {
+            "calculate": "format(datum.gap, '.1f') + '%'",
+            "as": "label"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "name",
+            "type": "nominal",
+            "sort": {
+              "field": "gap",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "title": null,
+              "ticks": false,
+              "domain": false,
+              "labelLimit": 200
+            }
+          },
+          "x": {
+            "field": "gap",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                -2,
+                21
+              ]
+            },
+            "axis": {
+              "title": "How much less women earn per hour than men (%)",
+              "values": [
+                0,
+                5,
+                10,
+                15,
+                20
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.72
+              }
+            },
+            "encoding": {
+              "color": {
+                "field": "kind",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "EU country",
+                    "EU average",
+                    "Outside the EU"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#2563eb",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "name",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "gap",
+                  "title": "Pay gap (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.gap >= 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.gap < 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -4,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "since-2010",
+      "title": "The EU's gender pay gap fell from 16% to 11% between 2010 and 2024",
+      "description": "Gap between men's and women's average gross hourly pay, as a percentage of men's pay. Spain's gap more than halved and Belgium's almost closed.",
+      "resources": [
+        "gender-pay-gap"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.gap_pct)",
+            "as": "gap"
+          },
+          {
+            "filter": "datum.yr >= 2010 && indexof(['EU27_2020','EE','ES','BE'], datum.area_code) >= 0"
+          },
+          {
+            "calculate": "datum.area_code == 'EU27_2020' ? 'EU average' : datum.area",
+            "as": "name"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "yr",
+                "as": "last"
+              }
+            ],
+            "groupby": [
+              "name"
+            ]
+          },
+          {
+            "calculate": "datum.name + ' ' + format(datum.gap, '.0f') + '%'",
+            "as": "label"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "nice": false
+            },
+            "axis": {
+              "title": "Year",
+              "format": "d",
+              "tickCount": 7
+            }
+          },
+          "y": {
+            "field": "gap",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                0,
+                32
+              ],
+              "nice": false
+            },
+            "axis": {
+              "title": "How much less women earn per hour than men (%)"
+            }
+          },
+          "color": {
+            "field": "name",
+            "type": "nominal",
+            "legend": null,
+            "scale": {
+              "domain": [
+                "EU average",
+                "Estonia",
+                "Spain",
+                "Belgium"
+              ],
+              "range": [
+                "#111827",
+                "#8b929d",
+                "#2563eb",
+                "#8b929d"
+              ]
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.2
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "name",
+                  "title": "Country"
+                },
+                {
+                  "field": "yr",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "gap",
+                  "title": "Pay gap (%)",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.yr == datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontWeight": 600
+            },
+            "encoding": {
+              "text": {
+                "field": "label"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

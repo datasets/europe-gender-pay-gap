@@ -1,0 +1,636 @@
+area,area_code,iso3,area_type,year,gap_pct,flags,flag_meaning,industry_classification
+Albania,AL,ALB,country,2018,6.8,,,NACE Rev. 2
+Austria,AT,AUT,country,2006,25.5,,,NACE Rev. 1.1
+Austria,AT,AUT,country,2007,25.5,,,NACE Rev. 2
+Austria,AT,AUT,country,2008,25.1,,,NACE Rev. 2
+Austria,AT,AUT,country,2009,24.3,,,NACE Rev. 2
+Austria,AT,AUT,country,2010,24.0,,,NACE Rev. 2
+Austria,AT,AUT,country,2011,23.5,,,NACE Rev. 2
+Austria,AT,AUT,country,2012,22.9,,,NACE Rev. 2
+Austria,AT,AUT,country,2013,22.3,,,NACE Rev. 2
+Austria,AT,AUT,country,2014,22.2,,,NACE Rev. 2
+Austria,AT,AUT,country,2015,21.8,,,NACE Rev. 2
+Austria,AT,AUT,country,2016,20.8,,,NACE Rev. 2
+Austria,AT,AUT,country,2017,20.7,,,NACE Rev. 2
+Austria,AT,AUT,country,2018,20.4,,,NACE Rev. 2
+Austria,AT,AUT,country,2019,20.0,,,NACE Rev. 2
+Austria,AT,AUT,country,2020,19.2,,,NACE Rev. 2
+Austria,AT,AUT,country,2021,19.1,,,NACE Rev. 2
+Austria,AT,AUT,country,2022,18.7,,,NACE Rev. 2
+Austria,AT,AUT,country,2023,18.3,p,provisional,NACE Rev. 2
+Austria,AT,AUT,country,2024,17.6,p,provisional,NACE Rev. 2
+Belgium,BE,BEL,country,2006,9.5,,,NACE Rev. 1.1
+Belgium,BE,BEL,country,2007,10.1,,,NACE Rev. 2
+Belgium,BE,BEL,country,2008,10.2,,,NACE Rev. 2
+Belgium,BE,BEL,country,2009,10.1,,,NACE Rev. 2
+Belgium,BE,BEL,country,2010,10.2,,,NACE Rev. 2
+Belgium,BE,BEL,country,2011,9.4,,,NACE Rev. 2
+Belgium,BE,BEL,country,2012,8.3,,,NACE Rev. 2
+Belgium,BE,BEL,country,2013,7.5,,,NACE Rev. 2
+Belgium,BE,BEL,country,2014,6.6,,,NACE Rev. 2
+Belgium,BE,BEL,country,2015,6.4,,,NACE Rev. 2
+Belgium,BE,BEL,country,2016,6.0,,,NACE Rev. 2
+Belgium,BE,BEL,country,2017,5.8,,,NACE Rev. 2
+Belgium,BE,BEL,country,2018,5.8,,,NACE Rev. 2
+Belgium,BE,BEL,country,2019,4.7,,,NACE Rev. 2
+Belgium,BE,BEL,country,2020,3.2,,,NACE Rev. 2
+Belgium,BE,BEL,country,2021,1.8,,,NACE Rev. 2
+Belgium,BE,BEL,country,2022,0.7,,,NACE Rev. 2
+Belgium,BE,BEL,country,2023,0.7,p,provisional,NACE Rev. 2
+Belgium,BE,BEL,country,2024,0.7,p,provisional,NACE Rev. 2
+Bulgaria,BG,BGR,country,2002,18.9,,,NACE Rev. 1.1
+Bulgaria,BG,BGR,country,2006,12.4,,,NACE Rev. 1.1
+Bulgaria,BG,BGR,country,2007,12.1,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2008,12.3,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2009,13.3,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2010,13.0,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2011,13.2,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2012,15.1,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2013,14.1,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2014,14.2,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2015,15.5,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2016,14.6,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2017,14.3,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2018,13.9,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2019,14.0,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2020,12.5,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2021,11.9,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2022,12.6,,,NACE Rev. 2
+Bulgaria,BG,BGR,country,2023,13.5,p,provisional,NACE Rev. 2
+Bulgaria,BG,BGR,country,2024,12.0,p,provisional,NACE Rev. 2
+Croatia,HR,HRV,country,2010,5.7,,,NACE Rev. 2
+Croatia,HR,HRV,country,2013,7.7,,,NACE Rev. 2
+Croatia,HR,HRV,country,2014,8.7,,,NACE Rev. 2
+Croatia,HR,HRV,country,2016,11.6,,,NACE Rev. 2
+Croatia,HR,HRV,country,2017,12.3,,,NACE Rev. 2
+Croatia,HR,HRV,country,2018,11.4,,,NACE Rev. 2
+Croatia,HR,HRV,country,2019,10.2,,,NACE Rev. 2
+Croatia,HR,HRV,country,2020,8.7,,,NACE Rev. 2
+Croatia,HR,HRV,country,2021,7.3,,,NACE Rev. 2
+Croatia,HR,HRV,country,2022,7.7,,,NACE Rev. 2
+Croatia,HR,HRV,country,2023,7.4,p,provisional,NACE Rev. 2
+Croatia,HR,HRV,country,2024,6.6,p,provisional,NACE Rev. 2
+Cyprus,CY,CYP,country,2002,22.5,,,NACE Rev. 1.1
+Cyprus,CY,CYP,country,2006,21.8,,,NACE Rev. 1.1
+Cyprus,CY,CYP,country,2007,22.0,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2008,19.5,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2009,17.8,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2010,16.8,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2011,16.1,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2012,15.6,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2013,14.9,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2014,14.2,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2015,13.2,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2016,12.3,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2017,11.2,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2018,10.4,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2019,10.5,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2020,9.9,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2021,11.0,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2022,11.9,,,NACE Rev. 2
+Cyprus,CY,CYP,country,2023,12.0,p,provisional,NACE Rev. 2
+Cyprus,CY,CYP,country,2024,11.8,p,provisional,NACE Rev. 2
+Czechia,CZ,CZE,country,2002,22.1,,,NACE Rev. 1.1
+Czechia,CZ,CZE,country,2006,23.4,,,NACE Rev. 1.1
+Czechia,CZ,CZE,country,2007,23.6,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2008,26.2,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2009,25.9,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2010,21.6,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2011,22.6,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2012,22.5,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2013,22.3,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2014,22.5,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2015,22.5,d,definition differs,NACE Rev. 2
+Czechia,CZ,CZE,country,2016,21.5,d,definition differs,NACE Rev. 2
+Czechia,CZ,CZE,country,2017,21.1,d,definition differs,NACE Rev. 2
+Czechia,CZ,CZE,country,2018,20.1,d,definition differs,NACE Rev. 2
+Czechia,CZ,CZE,country,2019,19.3,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2020,16.7,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2021,15.4,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2022,18.4,,,NACE Rev. 2
+Czechia,CZ,CZE,country,2023,18.0,dp,definition differs; provisional,NACE Rev. 2
+Czechia,CZ,CZE,country,2024,18.5,dp,definition differs; provisional,NACE Rev. 2
+Denmark,DK,DNK,country,2006,17.6,,,NACE Rev. 1.1
+Denmark,DK,DNK,country,2007,17.7,,,NACE Rev. 2
+Denmark,DK,DNK,country,2008,17.1,,,NACE Rev. 2
+Denmark,DK,DNK,country,2009,16.8,,,NACE Rev. 2
+Denmark,DK,DNK,country,2010,17.1,,,NACE Rev. 2
+Denmark,DK,DNK,country,2011,16.4,,,NACE Rev. 2
+Denmark,DK,DNK,country,2012,16.8,,,NACE Rev. 2
+Denmark,DK,DNK,country,2013,16.5,,,NACE Rev. 2
+Denmark,DK,DNK,country,2014,16.0,,,NACE Rev. 2
+Denmark,DK,DNK,country,2015,15.1,,,NACE Rev. 2
+Denmark,DK,DNK,country,2016,15.1,,,NACE Rev. 2
+Denmark,DK,DNK,country,2017,14.8,,,NACE Rev. 2
+Denmark,DK,DNK,country,2018,14.6,,,NACE Rev. 2
+Denmark,DK,DNK,country,2019,17.7,,,NACE Rev. 2
+Denmark,DK,DNK,country,2020,13.8,,,NACE Rev. 2
+Denmark,DK,DNK,country,2021,14.2,,,NACE Rev. 2
+Denmark,DK,DNK,country,2022,13.8,,,NACE Rev. 2
+Denmark,DK,DNK,country,2023,14.0,p,provisional,NACE Rev. 2
+Denmark,DK,DNK,country,2024,14.0,p,provisional,NACE Rev. 2
+Estonia,EE,EST,country,2006,29.8,,,NACE Rev. 1.1
+Estonia,EE,EST,country,2007,30.9,,,NACE Rev. 2
+Estonia,EE,EST,country,2008,27.6,,,NACE Rev. 2
+Estonia,EE,EST,country,2009,26.6,,,NACE Rev. 2
+Estonia,EE,EST,country,2010,27.7,,,NACE Rev. 2
+Estonia,EE,EST,country,2011,27.3,,,NACE Rev. 2
+Estonia,EE,EST,country,2012,29.9,,,NACE Rev. 2
+Estonia,EE,EST,country,2013,29.8,,,NACE Rev. 2
+Estonia,EE,EST,country,2014,28.1,,,NACE Rev. 2
+Estonia,EE,EST,country,2015,26.7,,,NACE Rev. 2
+Estonia,EE,EST,country,2016,24.8,,,NACE Rev. 2
+Estonia,EE,EST,country,2017,24.9,,,NACE Rev. 2
+Estonia,EE,EST,country,2018,21.8,,,NACE Rev. 2
+Estonia,EE,EST,country,2019,21.6,,,NACE Rev. 2
+Estonia,EE,EST,country,2020,21.0,,,NACE Rev. 2
+Estonia,EE,EST,country,2021,20.3,,,NACE Rev. 2
+Estonia,EE,EST,country,2022,21.1,,,NACE Rev. 2
+Estonia,EE,EST,country,2023,19.6,p,provisional,NACE Rev. 2
+Estonia,EE,EST,country,2024,18.8,p,provisional,NACE Rev. 2
+Finland,FI,FIN,country,2006,21.3,,,NACE Rev. 1.1
+Finland,FI,FIN,country,2007,20.2,,,NACE Rev. 2
+Finland,FI,FIN,country,2008,20.5,,,NACE Rev. 2
+Finland,FI,FIN,country,2009,20.8,,,NACE Rev. 2
+Finland,FI,FIN,country,2010,20.3,,,NACE Rev. 2
+Finland,FI,FIN,country,2011,19.1,,,NACE Rev. 2
+Finland,FI,FIN,country,2012,19.2,,,NACE Rev. 2
+Finland,FI,FIN,country,2013,18.8,,,NACE Rev. 2
+Finland,FI,FIN,country,2014,18.4,,,NACE Rev. 2
+Finland,FI,FIN,country,2015,17.5,,,NACE Rev. 2
+Finland,FI,FIN,country,2016,17.5,,,NACE Rev. 2
+Finland,FI,FIN,country,2017,17.1,,,NACE Rev. 2
+Finland,FI,FIN,country,2018,16.9,,,NACE Rev. 2
+Finland,FI,FIN,country,2019,16.7,,,NACE Rev. 2
+Finland,FI,FIN,country,2020,16.9,,,NACE Rev. 2
+Finland,FI,FIN,country,2021,16.9,,,NACE Rev. 2
+Finland,FI,FIN,country,2022,16.0,,,NACE Rev. 2
+Finland,FI,FIN,country,2023,16.8,p,provisional,NACE Rev. 2
+Finland,FI,FIN,country,2024,16.3,bp,break in series; provisional,NACE Rev. 2
+France,FR,FRA,country,2006,15.4,,,NACE Rev. 1.1
+France,FR,FRA,country,2007,17.3,,,NACE Rev. 2
+France,FR,FRA,country,2008,16.9,,,NACE Rev. 2
+France,FR,FRA,country,2009,15.2,,,NACE Rev. 2
+France,FR,FRA,country,2010,15.6,,,NACE Rev. 2
+France,FR,FRA,country,2011,15.7,,,NACE Rev. 2
+France,FR,FRA,country,2012,15.6,,,NACE Rev. 2
+France,FR,FRA,country,2013,15.5,,,NACE Rev. 2
+France,FR,FRA,country,2014,15.5,,,NACE Rev. 2
+France,FR,FRA,country,2015,15.6,,,NACE Rev. 2
+France,FR,FRA,country,2016,15.9,,,NACE Rev. 2
+France,FR,FRA,country,2017,16.3,,,NACE Rev. 2
+France,FR,FRA,country,2018,16.7,,,NACE Rev. 2
+France,FR,FRA,country,2019,16.0,,,NACE Rev. 2
+France,FR,FRA,country,2020,15.0,,,NACE Rev. 2
+France,FR,FRA,country,2021,13.7,,,NACE Rev. 2
+France,FR,FRA,country,2022,12.8,,,NACE Rev. 2
+France,FR,FRA,country,2023,12.3,p,provisional,NACE Rev. 2
+France,FR,FRA,country,2024,11.8,p,provisional,NACE Rev. 2
+Germany,DE,DEU,country,2006,22.7,,,NACE Rev. 1.1
+Germany,DE,DEU,country,2007,22.8,,,NACE Rev. 2
+Germany,DE,DEU,country,2008,22.8,,,NACE Rev. 2
+Germany,DE,DEU,country,2009,22.6,,,NACE Rev. 2
+Germany,DE,DEU,country,2010,22.3,,,NACE Rev. 2
+Germany,DE,DEU,country,2011,22.4,,,NACE Rev. 2
+Germany,DE,DEU,country,2012,22.7,,,NACE Rev. 2
+Germany,DE,DEU,country,2013,22.1,,,NACE Rev. 2
+Germany,DE,DEU,country,2014,22.3,,,NACE Rev. 2
+Germany,DE,DEU,country,2015,21.8,,,NACE Rev. 2
+Germany,DE,DEU,country,2016,21.1,,,NACE Rev. 2
+Germany,DE,DEU,country,2017,20.4,,,NACE Rev. 2
+Germany,DE,DEU,country,2018,20.1,,,NACE Rev. 2
+Germany,DE,DEU,country,2019,19.2,,,NACE Rev. 2
+Germany,DE,DEU,country,2020,18.3,,,NACE Rev. 2
+Germany,DE,DEU,country,2021,17.6,,,NACE Rev. 2
+Germany,DE,DEU,country,2022,17.7,b,break in series,NACE Rev. 2
+Germany,DE,DEU,country,2023,17.6,p,provisional,NACE Rev. 2
+Germany,DE,DEU,country,2024,15.6,p,provisional,NACE Rev. 2
+Greece,EL,GRC,country,2002,25.5,,,NACE Rev. 1.1
+Greece,EL,GRC,country,2006,20.7,,,NACE Rev. 1.1
+Greece,EL,GRC,country,2007,21.5,,,NACE Rev. 2
+Greece,EL,GRC,country,2008,22.0,d,definition differs,NACE Rev. 2
+Greece,EL,GRC,country,2010,15.0,,,NACE Rev. 2
+Greece,EL,GRC,country,2014,12.5,,,NACE Rev. 2
+Greece,EL,GRC,country,2018,10.4,,,NACE Rev. 2
+Greece,EL,GRC,country,2022,13.5,,,NACE Rev. 2
+Greece,EL,GRC,country,2023,13.6,p,provisional,NACE Rev. 2
+Greece,EL,GRC,country,2024,13.4,p,provisional,NACE Rev. 2
+Hungary,HU,HUN,country,2002,19.1,,,NACE Rev. 1.1
+Hungary,HU,HUN,country,2006,14.4,,,NACE Rev. 1.1
+Hungary,HU,HUN,country,2007,16.3,,,NACE Rev. 2
+Hungary,HU,HUN,country,2008,17.5,,,NACE Rev. 2
+Hungary,HU,HUN,country,2009,17.1,,,NACE Rev. 2
+Hungary,HU,HUN,country,2010,17.6,,,NACE Rev. 2
+Hungary,HU,HUN,country,2011,18.0,,,NACE Rev. 2
+Hungary,HU,HUN,country,2012,20.1,,,NACE Rev. 2
+Hungary,HU,HUN,country,2013,18.4,,,NACE Rev. 2
+Hungary,HU,HUN,country,2014,15.1,,,NACE Rev. 2
+Hungary,HU,HUN,country,2015,14.0,,,NACE Rev. 2
+Hungary,HU,HUN,country,2016,14.0,,,NACE Rev. 2
+Hungary,HU,HUN,country,2017,15.9,b,break in series,NACE Rev. 2
+Hungary,HU,HUN,country,2018,14.2,,,NACE Rev. 2
+Hungary,HU,HUN,country,2019,18.2,b,break in series,NACE Rev. 2
+Hungary,HU,HUN,country,2020,17.1,p,provisional,NACE Rev. 2
+Hungary,HU,HUN,country,2021,17.2,p,provisional,NACE Rev. 2
+Hungary,HU,HUN,country,2022,17.5,p,provisional,NACE Rev. 2
+Hungary,HU,HUN,country,2023,17.8,p,provisional,NACE Rev. 2
+Hungary,HU,HUN,country,2024,16.9,p,provisional,NACE Rev. 2
+Iceland,IS,ISL,country,2007,24.0,,,NACE Rev. 2
+Iceland,IS,ISL,country,2008,20.7,,,NACE Rev. 2
+Iceland,IS,ISL,country,2009,18.0,,,NACE Rev. 2
+Iceland,IS,ISL,country,2010,17.7,,,NACE Rev. 2
+Iceland,IS,ISL,country,2011,17.8,,,NACE Rev. 2
+Iceland,IS,ISL,country,2012,17.7,,,NACE Rev. 2
+Iceland,IS,ISL,country,2013,19.0,,,NACE Rev. 2
+Iceland,IS,ISL,country,2014,16.7,,,NACE Rev. 2
+Iceland,IS,ISL,country,2015,17.5,,,NACE Rev. 2
+Iceland,IS,ISL,country,2016,15.8,,,NACE Rev. 2
+Iceland,IS,ISL,country,2017,15.3,,,NACE Rev. 2
+Iceland,IS,ISL,country,2018,13.8,,,NACE Rev. 2
+Iceland,IS,ISL,country,2019,14.1,p,provisional,NACE Rev. 2
+Iceland,IS,ISL,country,2020,12.0,,,NACE Rev. 2
+Iceland,IS,ISL,country,2021,10.2,,,NACE Rev. 2
+Iceland,IS,ISL,country,2022,9.0,,,NACE Rev. 2
+Iceland,IS,ISL,country,2023,9.7,p,provisional,NACE Rev. 2
+Iceland,IS,ISL,country,2024,11.1,p,provisional,NACE Rev. 2
+Ireland,IE,IRL,country,2002,15.1,,,NACE Rev. 1.1
+Ireland,IE,IRL,country,2006,17.2,,,NACE Rev. 1.1
+Ireland,IE,IRL,country,2007,17.3,,,NACE Rev. 2
+Ireland,IE,IRL,country,2008,12.6,,,NACE Rev. 2
+Ireland,IE,IRL,country,2009,12.6,,,NACE Rev. 2
+Ireland,IE,IRL,country,2010,13.9,,,NACE Rev. 2
+Ireland,IE,IRL,country,2011,12.7,,,NACE Rev. 2
+Ireland,IE,IRL,country,2012,12.2,,,NACE Rev. 2
+Ireland,IE,IRL,country,2013,12.9,,,NACE Rev. 2
+Ireland,IE,IRL,country,2014,13.9,,,NACE Rev. 2
+Ireland,IE,IRL,country,2015,13.9,,,NACE Rev. 2
+Ireland,IE,IRL,country,2016,14.2,,,NACE Rev. 2
+Ireland,IE,IRL,country,2017,14.4,,,NACE Rev. 2
+Ireland,IE,IRL,country,2018,11.3,,,NACE Rev. 2
+Ireland,IE,IRL,country,2019,10.3,,,NACE Rev. 2
+Ireland,IE,IRL,country,2020,9.0,,,NACE Rev. 2
+Ireland,IE,IRL,country,2021,9.9,,,NACE Rev. 2
+Ireland,IE,IRL,country,2022,9.3,,,NACE Rev. 2
+Ireland,IE,IRL,country,2023,8.6,p,provisional,NACE Rev. 2
+Ireland,IE,IRL,country,2024,8.3,p,provisional,NACE Rev. 2
+Italy,IT,ITA,country,2006,4.4,,,NACE Rev. 1.1
+Italy,IT,ITA,country,2007,5.1,,,NACE Rev. 2
+Italy,IT,ITA,country,2008,4.9,,,NACE Rev. 2
+Italy,IT,ITA,country,2009,5.5,,,NACE Rev. 2
+Italy,IT,ITA,country,2010,5.3,,,NACE Rev. 2
+Italy,IT,ITA,country,2011,5.7,,,NACE Rev. 2
+Italy,IT,ITA,country,2012,6.5,,,NACE Rev. 2
+Italy,IT,ITA,country,2013,7.0,,,NACE Rev. 2
+Italy,IT,ITA,country,2014,6.1,,,NACE Rev. 2
+Italy,IT,ITA,country,2015,5.5,,,NACE Rev. 2
+Italy,IT,ITA,country,2016,5.3,,,NACE Rev. 2
+Italy,IT,ITA,country,2017,5.0,,,NACE Rev. 2
+Italy,IT,ITA,country,2018,5.5,,,NACE Rev. 2
+Italy,IT,ITA,country,2019,4.6,,,NACE Rev. 2
+Italy,IT,ITA,country,2020,4.0,,,NACE Rev. 2
+Italy,IT,ITA,country,2021,4.7,,,NACE Rev. 2
+Italy,IT,ITA,country,2022,3.8,,,NACE Rev. 2
+Italy,IT,ITA,country,2023,2.2,p,provisional,NACE Rev. 2
+Italy,IT,ITA,country,2024,5.3,p,provisional,NACE Rev. 2
+Latvia,LV,LVA,country,2006,15.1,,,NACE Rev. 1.1
+Latvia,LV,LVA,country,2007,13.6,,,NACE Rev. 2
+Latvia,LV,LVA,country,2008,11.8,,,NACE Rev. 2
+Latvia,LV,LVA,country,2009,13.1,,,NACE Rev. 2
+Latvia,LV,LVA,country,2010,15.5,,,NACE Rev. 2
+Latvia,LV,LVA,country,2011,14.1,,,NACE Rev. 2
+Latvia,LV,LVA,country,2012,14.9,,,NACE Rev. 2
+Latvia,LV,LVA,country,2013,16.0,,,NACE Rev. 2
+Latvia,LV,LVA,country,2014,17.3,,,NACE Rev. 2
+Latvia,LV,LVA,country,2015,18.4,,,NACE Rev. 2
+Latvia,LV,LVA,country,2016,19.7,,,NACE Rev. 2
+Latvia,LV,LVA,country,2017,19.8,,,NACE Rev. 2
+Latvia,LV,LVA,country,2018,19.6,,,NACE Rev. 2
+Latvia,LV,LVA,country,2019,21.6,,,NACE Rev. 2
+Latvia,LV,LVA,country,2020,23.2,,,NACE Rev. 2
+Latvia,LV,LVA,country,2021,15.9,,,NACE Rev. 2
+Latvia,LV,LVA,country,2022,18.9,,,NACE Rev. 2
+Latvia,LV,LVA,country,2023,16.4,p,provisional,NACE Rev. 2
+Latvia,LV,LVA,country,2024,13.9,p,provisional,NACE Rev. 2
+Lithuania,LT,LTU,country,2002,13.2,,,NACE Rev. 1.1
+Lithuania,LT,LTU,country,2006,17.1,,,NACE Rev. 1.1
+Lithuania,LT,LTU,country,2007,22.6,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2008,21.6,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2009,15.3,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2010,11.9,b,break in series,NACE Rev. 2
+Lithuania,LT,LTU,country,2011,11.5,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2012,11.9,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2013,12.2,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2014,13.3,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2015,14.2,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2016,14.4,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2017,15.2,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2018,14.0,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2019,12.9,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2020,12.3,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2021,10.9,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2022,10.5,,,NACE Rev. 2
+Lithuania,LT,LTU,country,2023,11.5,p,provisional,NACE Rev. 2
+Lithuania,LT,LTU,country,2024,10.0,p,provisional,NACE Rev. 2
+Luxembourg,LU,LUX,country,2006,10.7,,,NACE Rev. 1.1
+Luxembourg,LU,LUX,country,2007,10.2,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2008,9.7,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2009,9.2,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2010,8.7,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2011,7.9,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2012,7.0,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2013,6.2,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2014,5.4,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2015,4.7,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2016,3.9,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2017,2.6,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2018,1.4,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2019,0.9,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2020,0.3,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2021,-0.2,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2022,-0.7,,,NACE Rev. 2
+Luxembourg,LU,LUX,country,2023,-0.9,p,provisional,NACE Rev. 2
+Luxembourg,LU,LUX,country,2024,-0.8,p,provisional,NACE Rev. 2
+Malta,MT,MLT,country,2006,5.2,,,NACE Rev. 1.1
+Malta,MT,MLT,country,2007,7.8,,,NACE Rev. 2
+Malta,MT,MLT,country,2008,9.2,,,NACE Rev. 2
+Malta,MT,MLT,country,2009,7.7,,,NACE Rev. 2
+Malta,MT,MLT,country,2010,7.2,,,NACE Rev. 2
+Malta,MT,MLT,country,2011,7.7,,,NACE Rev. 2
+Malta,MT,MLT,country,2012,9.5,,,NACE Rev. 2
+Malta,MT,MLT,country,2013,9.7,,,NACE Rev. 2
+Malta,MT,MLT,country,2014,10.6,,,NACE Rev. 2
+Malta,MT,MLT,country,2015,10.7,,,NACE Rev. 2
+Malta,MT,MLT,country,2016,11.6,,,NACE Rev. 2
+Malta,MT,MLT,country,2017,13.2,,,NACE Rev. 2
+Malta,MT,MLT,country,2018,13.0,,,NACE Rev. 2
+Malta,MT,MLT,country,2019,10.5,,,NACE Rev. 2
+Malta,MT,MLT,country,2020,7.9,,,NACE Rev. 2
+Malta,MT,MLT,country,2021,7.2,,,NACE Rev. 2
+Malta,MT,MLT,country,2022,5.8,,,NACE Rev. 2
+Malta,MT,MLT,country,2023,5.1,p,provisional,NACE Rev. 2
+Malta,MT,MLT,country,2024,4.9,p,provisional,NACE Rev. 2
+Montenegro,ME,MNE,country,2014,7.7,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2002,18.7,,,NACE Rev. 1.1
+Netherlands,NL,NLD,country,2006,23.6,,,NACE Rev. 1.1
+Netherlands,NL,NLD,country,2007,19.3,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2008,18.9,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2009,18.5,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2010,17.8,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2011,18.8,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2012,18.0,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2013,17.2,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2014,17.0,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2015,16.1,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2016,15.6,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2017,15.1,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2018,14.7,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2019,14.9,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2020,14.7,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2021,14.3,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2022,14.0,,,NACE Rev. 2
+Netherlands,NL,NLD,country,2023,12.5,p,provisional,NACE Rev. 2
+Netherlands,NL,NLD,country,2024,11.2,p,provisional,NACE Rev. 2
+North Macedonia,MK,MKD,country,2014,9.1,,,NACE Rev. 2
+Norway,NO,NOR,country,2006,16.0,,,NACE Rev. 1.1
+Norway,NO,NOR,country,2007,15.6,,,NACE Rev. 2
+Norway,NO,NOR,country,2008,17.0,,,NACE Rev. 2
+Norway,NO,NOR,country,2009,16.5,,,NACE Rev. 2
+Norway,NO,NOR,country,2010,16.1,,,NACE Rev. 2
+Norway,NO,NOR,country,2011,15.7,,,NACE Rev. 2
+Norway,NO,NOR,country,2012,14.7,,,NACE Rev. 2
+Norway,NO,NOR,country,2013,15.5,,,NACE Rev. 2
+Norway,NO,NOR,country,2014,14.5,,,NACE Rev. 2
+Norway,NO,NOR,country,2015,16.0,,,NACE Rev. 2
+Norway,NO,NOR,country,2016,14.5,,,NACE Rev. 2
+Norway,NO,NOR,country,2017,13.7,,,NACE Rev. 2
+Norway,NO,NOR,country,2018,13.2,,,NACE Rev. 2
+Norway,NO,NOR,country,2019,13.3,d,definition differs,NACE Rev. 2
+Norway,NO,NOR,country,2020,13.6,d,definition differs,NACE Rev. 2
+Norway,NO,NOR,country,2021,13.4,d,definition differs,NACE Rev. 2
+Norway,NO,NOR,country,2022,13.7,d,definition differs,NACE Rev. 2
+Norway,NO,NOR,country,2023,12.8,dp,definition differs; provisional,NACE Rev. 2
+Norway,NO,NOR,country,2024,13.0,dp,definition differs; provisional,NACE Rev. 2
+Poland,PL,POL,country,2002,7.5,,,NACE Rev. 1.1
+Poland,PL,POL,country,2006,7.5,,,NACE Rev. 1.1
+Poland,PL,POL,country,2007,14.9,,,NACE Rev. 2
+Poland,PL,POL,country,2008,11.4,,,NACE Rev. 2
+Poland,PL,POL,country,2009,8.0,,,NACE Rev. 2
+Poland,PL,POL,country,2010,4.5,,,NACE Rev. 2
+Poland,PL,POL,country,2011,5.5,,,NACE Rev. 2
+Poland,PL,POL,country,2012,6.4,,,NACE Rev. 2
+Poland,PL,POL,country,2013,7.1,,,NACE Rev. 2
+Poland,PL,POL,country,2014,7.7,,,NACE Rev. 2
+Poland,PL,POL,country,2015,7.3,,,NACE Rev. 2
+Poland,PL,POL,country,2016,7.1,,,NACE Rev. 2
+Poland,PL,POL,country,2017,7.0,,,NACE Rev. 2
+Poland,PL,POL,country,2018,8.5,,,NACE Rev. 2
+Poland,PL,POL,country,2019,6.5,,,NACE Rev. 2
+Poland,PL,POL,country,2020,4.5,,,NACE Rev. 2
+Poland,PL,POL,country,2021,6.2,,,NACE Rev. 2
+Poland,PL,POL,country,2022,7.8,,,NACE Rev. 2
+Poland,PL,POL,country,2023,5.9,p,provisional,NACE Rev. 2
+Poland,PL,POL,country,2024,4.0,p,provisional,NACE Rev. 2
+Portugal,PT,PRT,country,2006,8.4,,,NACE Rev. 1.1
+Portugal,PT,PRT,country,2007,8.5,,,NACE Rev. 2
+Portugal,PT,PRT,country,2008,9.2,,,NACE Rev. 2
+Portugal,PT,PRT,country,2009,10.0,,,NACE Rev. 2
+Portugal,PT,PRT,country,2010,12.8,,,NACE Rev. 2
+Portugal,PT,PRT,country,2011,12.9,,,NACE Rev. 2
+Portugal,PT,PRT,country,2012,15.0,,,NACE Rev. 2
+Portugal,PT,PRT,country,2013,13.3,,,NACE Rev. 2
+Portugal,PT,PRT,country,2014,14.9,,,NACE Rev. 2
+Portugal,PT,PRT,country,2015,16.0,,,NACE Rev. 2
+Portugal,PT,PRT,country,2016,13.9,,,NACE Rev. 2
+Portugal,PT,PRT,country,2017,10.8,,,NACE Rev. 2
+Portugal,PT,PRT,country,2018,8.9,,,NACE Rev. 2
+Portugal,PT,PRT,country,2019,9.4,,,NACE Rev. 2
+Portugal,PT,PRT,country,2020,8.3,,,NACE Rev. 2
+Portugal,PT,PRT,country,2021,7.1,,,NACE Rev. 2
+Portugal,PT,PRT,country,2022,6.3,,,NACE Rev. 2
+Portugal,PT,PRT,country,2023,8.6,p,provisional,NACE Rev. 2
+Portugal,PT,PRT,country,2024,7.0,p,provisional,NACE Rev. 2
+Romania,RO,ROU,country,2002,16.0,,,NACE Rev. 1.1
+Romania,RO,ROU,country,2006,7.8,,,NACE Rev. 1.1
+Romania,RO,ROU,country,2007,12.5,d,definition differs,NACE Rev. 2
+Romania,RO,ROU,country,2008,8.5,d,definition differs,NACE Rev. 2
+Romania,RO,ROU,country,2009,7.4,d,definition differs,NACE Rev. 2
+Romania,RO,ROU,country,2010,8.8,,,NACE Rev. 2
+Romania,RO,ROU,country,2011,9.6,,,NACE Rev. 2
+Romania,RO,ROU,country,2012,6.9,,,NACE Rev. 2
+Romania,RO,ROU,country,2013,4.9,,,NACE Rev. 2
+Romania,RO,ROU,country,2014,4.5,,,NACE Rev. 2
+Romania,RO,ROU,country,2015,5.6,e,estimated,NACE Rev. 2
+Romania,RO,ROU,country,2016,4.8,e,estimated,NACE Rev. 2
+Romania,RO,ROU,country,2017,2.9,e,estimated,NACE Rev. 2
+Romania,RO,ROU,country,2018,2.2,,,NACE Rev. 2
+Romania,RO,ROU,country,2019,2.6,,,NACE Rev. 2
+Romania,RO,ROU,country,2020,0.9,,,NACE Rev. 2
+Romania,RO,ROU,country,2021,1.4,,,NACE Rev. 2
+Romania,RO,ROU,country,2022,1.5,,,NACE Rev. 2
+Romania,RO,ROU,country,2023,3.8,e,estimated,NACE Rev. 2
+Romania,RO,ROU,country,2024,3.7,e,estimated,NACE Rev. 2
+Serbia,RS,SRB,country,2014,8.7,,,NACE Rev. 2
+Serbia,RS,SRB,country,2018,9.6,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2002,27.7,,,NACE Rev. 1.1
+Slovakia,SK,SVK,country,2006,25.8,,,NACE Rev. 1.1
+Slovakia,SK,SVK,country,2007,23.6,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2008,20.9,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2009,21.9,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2010,19.6,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2011,20.1,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2012,20.8,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2013,18.8,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2014,19.7,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2015,19.7,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2016,19.2,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2017,20.1,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2018,19.8,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2019,18.2,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2020,15.4,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2021,16.0,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2022,16.8,,,NACE Rev. 2
+Slovakia,SK,SVK,country,2023,15.7,p,provisional,NACE Rev. 2
+Slovakia,SK,SVK,country,2024,15.7,p,provisional,NACE Rev. 2
+Slovenia,SI,SVN,country,2002,6.1,,,NACE Rev. 1.1
+Slovenia,SI,SVN,country,2006,8.0,,,NACE Rev. 1.1
+Slovenia,SI,SVN,country,2007,5.0,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2008,4.1,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2009,-0.9,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2010,0.9,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2011,3.3,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2012,4.5,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2013,6.3,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2014,7.0,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2015,8.2,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2016,8.1,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2017,8.4,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2018,9.3,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2019,7.5,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2020,2.4,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2021,2.7,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2022,6.8,,,NACE Rev. 2
+Slovenia,SI,SVN,country,2023,6.0,bp,break in series; provisional,NACE Rev. 2
+Slovenia,SI,SVN,country,2024,8.0,p,provisional,NACE Rev. 2
+Spain,ES,ESP,country,2002,20.2,,,NACE Rev. 1.1
+Spain,ES,ESP,country,2006,17.9,,,NACE Rev. 1.1
+Spain,ES,ESP,country,2007,18.1,,,NACE Rev. 2
+Spain,ES,ESP,country,2008,16.1,,,NACE Rev. 2
+Spain,ES,ESP,country,2009,16.7,,,NACE Rev. 2
+Spain,ES,ESP,country,2010,16.2,,,NACE Rev. 2
+Spain,ES,ESP,country,2011,17.6,,,NACE Rev. 2
+Spain,ES,ESP,country,2012,18.7,,,NACE Rev. 2
+Spain,ES,ESP,country,2013,17.8,,,NACE Rev. 2
+Spain,ES,ESP,country,2014,14.9,,,NACE Rev. 2
+Spain,ES,ESP,country,2015,14.1,,,NACE Rev. 2
+Spain,ES,ESP,country,2016,14.8,,,NACE Rev. 2
+Spain,ES,ESP,country,2017,13.5,,,NACE Rev. 2
+Spain,ES,ESP,country,2018,11.9,,,NACE Rev. 2
+Spain,ES,ESP,country,2019,9.6,,,NACE Rev. 2
+Spain,ES,ESP,country,2020,9.3,,,NACE Rev. 2
+Spain,ES,ESP,country,2021,9.3,,,NACE Rev. 2
+Spain,ES,ESP,country,2022,9.2,,,NACE Rev. 2
+Spain,ES,ESP,country,2023,7.3,p,provisional,NACE Rev. 2
+Spain,ES,ESP,country,2024,7.3,p,provisional,NACE Rev. 2
+Sweden,SE,SWE,country,2006,16.5,,,NACE Rev. 1.1
+Sweden,SE,SWE,country,2007,17.8,,,NACE Rev. 2
+Sweden,SE,SWE,country,2008,16.9,,,NACE Rev. 2
+Sweden,SE,SWE,country,2009,15.7,,,NACE Rev. 2
+Sweden,SE,SWE,country,2010,15.4,,,NACE Rev. 2
+Sweden,SE,SWE,country,2011,15.6,,,NACE Rev. 2
+Sweden,SE,SWE,country,2012,15.5,,,NACE Rev. 2
+Sweden,SE,SWE,country,2013,14.6,,,NACE Rev. 2
+Sweden,SE,SWE,country,2014,13.8,,,NACE Rev. 2
+Sweden,SE,SWE,country,2015,14.0,,,NACE Rev. 2
+Sweden,SE,SWE,country,2016,13.3,,,NACE Rev. 2
+Sweden,SE,SWE,country,2017,12.5,,,NACE Rev. 2
+Sweden,SE,SWE,country,2018,12.1,,,NACE Rev. 2
+Sweden,SE,SWE,country,2019,11.1,,,NACE Rev. 2
+Sweden,SE,SWE,country,2020,10.5,,,NACE Rev. 2
+Sweden,SE,SWE,country,2021,10.3,,,NACE Rev. 2
+Sweden,SE,SWE,country,2022,10.4,,,NACE Rev. 2
+Sweden,SE,SWE,country,2023,11.2,p,provisional,NACE Rev. 2
+Sweden,SE,SWE,country,2024,11.2,p,provisional,NACE Rev. 2
+Switzerland,CH,CHE,country,2006,18.6,,,NACE Rev. 1.1
+Switzerland,CH,CHE,country,2008,18.4,d,definition differs,NACE Rev. 2
+Switzerland,CH,CHE,country,2009,18.4,d,definition differs,NACE Rev. 2
+Switzerland,CH,CHE,country,2010,17.8,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2011,17.6,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2012,17.4,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2013,17.6,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2014,17.4,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2015,17.9,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2016,17.4,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2017,17.6,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2018,18.6,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2019,18.4,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2020,18.0,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2021,17.0,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2022,17.0,,,NACE Rev. 2
+Switzerland,CH,CHE,country,2023,17.2,p,provisional,NACE Rev. 2
+Switzerland,CH,CHE,country,2024,16.0,p,provisional,NACE Rev. 2
+Türkiye,TR,TUR,country,2006,-2.2,,,NACE Rev. 1.1
+Türkiye,TR,TUR,country,2014,-1.3,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2002,27.3,,,NACE Rev. 1.1
+United Kingdom,UK,GBR,country,2006,24.3,,,NACE Rev. 1.1
+United Kingdom,UK,GBR,country,2007,20.8,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2008,21.4,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2009,20.6,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2010,23.3,b,break in series,NACE Rev. 2
+United Kingdom,UK,GBR,country,2011,21.8,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2012,22.6,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2013,21.0,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2014,20.9,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2015,21.0,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2016,20.7,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2017,20.8,,,NACE Rev. 2
+United Kingdom,UK,GBR,country,2018,19.8,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2010,17.0,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2011,17.3,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2012,17.6,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2013,17.1,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2014,16.8,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2015,16.5,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2016,16.2,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2017,15.7,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2018,15.3,,,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2019,14.6,p,provisional,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2020,14.0,p,provisional,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2021,13.4,p,provisional,NACE Rev. 2
+Euro area - 19 countries (2015-2022),EA19,,group,2022,13.2,p,provisional,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2010,16.9,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2011,17.2,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2012,17.4,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2013,17.0,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2014,16.8,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2015,16.4,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2016,16.2,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2017,15.6,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2018,15.3,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2019,14.4,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2020,13.7,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2021,13.0,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2022,12.7,,,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2023,12.1,p,provisional,NACE Rev. 2
+Euro area - 20 countries (2023-2025),EA20,,group,2024,11.4,p,provisional,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2019,14.4,,,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2020,13.7,,,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2021,13.0,,,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2022,12.7,,,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2023,12.1,p,provisional,NACE Rev. 2
+Euro area - 21 countries (from 2026),EA21,,group,2024,11.4,p,provisional,NACE Rev. 2
+European Union - 27 countries (2007-2013),EU27_2007,,group,2006,17.7,,,NACE Rev. 1.1
+European Union - 27 countries (from 2020),EU27_2020,,group,2010,15.8,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2011,16.2,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2012,16.4,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2013,16.0,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2014,15.7,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2015,15.5,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2016,15.1,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2017,14.6,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2018,14.4,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2019,13.7,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2020,12.7,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2021,12.3,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2022,12.2,,,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2023,11.7,p,provisional,NACE Rev. 2
+European Union - 27 countries (from 2020),EU27_2020,,group,2024,11.1,p,provisional,NACE Rev. 2
