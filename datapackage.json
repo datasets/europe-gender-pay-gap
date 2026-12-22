@@ -1,7 +1,7 @@
 {
   "name": "europe-gender-pay-gap",
   "title": "Gender Pay Gap by Country in Europe",
-  "description": "Women in Estonia earn 19% less per hour than men, the widest gender pay gap in the EU; in Luxembourg they earn slightly more. The difference between men's and women's average hourly pay in 36 European countries by year since 2002, with breakdowns by industry and age.",
+  "description": "Across all jobs, women in Estonia earn on average 19% less per hour than men, the EU's widest gender pay gap; in Luxembourg they earn slightly more. Men's and women's average hourly pay compared in 36 European countries since 2002, by industry and age.",
   "keywords": [
     "gender pay gap by country",
     "gender pay gap Europe",
@@ -134,7 +134,7 @@
           {
             "name": "industry_classification",
             "type": "string",
-            "description": "Industry list used to decide which employers count: NACE Rev. 1.1 for 2002 and 2006, NACE Rev. 2 from 2007. Eurostat calls the two a close match, but treat 2007 as a small break.",
+            "description": "Industry list used to decide which employers count: NACE Rev. 1.1 for 2002 and 2006, NACE Rev. 2 from 2007. The source also changes in 2007, from a four-yearly survey to national estimates, so do not read 2006 to 2007 as a real change.",
             "constraints": {
               "enum": [
                 "NACE Rev. 1.1",
@@ -310,7 +310,7 @@
     {
       "name": "latest-ranking",
       "title": "Women in Estonia earn 19% less per hour than men; in Luxembourg they earn slightly more",
-      "description": "Gap between men's and women's average gross hourly pay in 2024, as a percentage of men's pay. It covers all employees together and does not compare men and women in the same job.",
+      "description": "Gap between men's and women's average gross hourly pay in 2024, as a percentage of men's pay. It averages across all jobs in firms with 10 or more staff and does not compare men and women in the same job.",
       "resources": [
         "gender-pay-gap"
       ],
