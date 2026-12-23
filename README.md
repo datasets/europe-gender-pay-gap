@@ -29,7 +29,7 @@ The gap is a percentage of men's average gross hourly pay. Negative means women 
 
 ## Source and licence
 
-Eurostat, tables [sdg_05_20](https://doi.org/10.2908/SDG_05_20), [earn_gr_gpgr2](https://doi.org/10.2908/EARN_GR_GPGR2) and [earn_gr_gpgr2ag](https://doi.org/10.2908/EARN_GR_GPGR2AG), retrieved 23 December 2026. [Eurostat's reuse policy](https://ec.europa.eu/eurostat/web/main/help/copyright-notice) allows reuse with credit; the licence is CC BY 4.0. We reshaped the tables and added country codes; Eurostat is not responsible for this version.
+Eurostat, tables [sdg_05_20](https://doi.org/10.2908/SDG_05_20), [earn_gr_gpgr2](https://doi.org/10.2908/EARN_GR_GPGR2) and [earn_gr_gpgr2ag](https://doi.org/10.2908/EARN_GR_GPGR2AG), retrieved 23 December 2026. [Eurostat's reuse policy](https://ec.europa.eu/eurostat/web/main/help/copyright-notice) allows reuse with credit; the licence is CC BY 4.0. Its commercial reuse rule leaves out countries that are not EU or EFTA members or candidates; we kept the UK because its figures, 2002 to 2018, date from when it was a member. We reshaped the tables and added country codes; Eurostat is not responsible for this version.
 
 ## Upkeep
 
